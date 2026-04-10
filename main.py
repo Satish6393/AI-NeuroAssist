@@ -64,7 +64,10 @@ while True:
                     print("Final Text:", text)
                     speak(text) #🔊 Speak the text
                 else:
-                    text += key
+                    if key == "_SPACE_":
+                        text += " "
+                    else:
+                        text += key
 
                 cv2.putText(frame, "SELECTED: " + key, (50, 150),
                             cv2.FONT_HERSHEY_SIMPLEX, 1, (0,255,0), 2)
